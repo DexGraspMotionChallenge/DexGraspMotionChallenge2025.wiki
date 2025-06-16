@@ -1,0 +1,56 @@
+# Dexterous Grasp Motion Challenge （HANDS Workshop@ICCV2025）
+
+## **Challenge Overview**
+
+Grasp motion generation for human-like multi-fingered hands has wide applications in animation, robotic grasping, mixed reality interaction, etc. Therefore, we design a grasp motion generation challenge that aims at producing physical plausible grasp motion trajectories conditioned on 3D objects.
+
+The challenge is built on the **GraspM3 dataset**. An example for the training and testing of grasp motion generation will be provided prior to the challenge via github (this repository). 
+
+## **Important Dates**
+
+- Submission Deadline:  September 1, 2025 **(TBD)**
+- Award Announcement and Workshop Presentations: September 15, 2025 **(TBD)**
+
+## **Rules**
+
+- The evaluation process is conducted in Isaac Gym, and the test set objects are not visible to participants.
+- Participants are allowed to adjust simulation parameters, provided they clearly specify all modifications made to the environment. However, please note that altering these parameters may compromise the integrity of the evaluation setup and could result in rollout failures.
+- For fair comparisons, only methods trained using the datasets from this challenge are qualified for winning.
+- Participants may not use the objects not in the dataset  in any manner for developing the method, such as self-supervised pre-training on the test split, training reinforcement learning algorithms.
+- Participants may use the objects  from the **Objaverse** dataset or other datasets to evaluate the algorithm before submission.
+
+## **Dataset**
+
+**Training Set**
+
+- The objects for the challenge are from the **ShapeNet** dataset, which contains **4,967** objects and approximately **160,000** trajectory records.
+- All trajectories were tested in **Isaac Gym** and were able to successfully grasp the objects. Each object was assigned a mass of 200 grams and a friction coefficient of 1. A fixed PID controller with preset parameters was used for control.
+
+**Test Set**
+
+- The challenge uses a subset of objects from the **Objaverse** dataset.  The distribution of the size of the testing objects is roughly the same with that of training objects.
+
+## **Evaluation**
+
+- The testing phase consists of an easy track and a hard track.
+    - In the easy track, the mass and friction parameters are the same as those in the training environment: each object was assigned a mass of 200 grams and a friction coefficient of 1.
+    - In the hard track, the mass and the friction for each object are uniformly sampled from **[50grams, 500grams] and [0.1, 1].**
+- By default, all grasps are initialized in the righthand side, at a random position 15–20 cm away. The palm is oriented toward the object to ensure proper approach direction.  The orientation of the objects is uniformly randomized.
+- Participants will be provided with training scripts, evaluation interfaces, and sample simulation pipelines to facilitate model development and evaluation.
+
+## **Get Started**
+
+- Please go to the [HANDS Workshop official page](https://hands-workshop.org/challenge2025.html) to register your team.
+- An example for the training and testing of grasp motion generation can be found in this repository.
+
+## **Submission Method**
+
+Participants are required to submit following files：
+
+- Model weight files
+- Model inference code
+- Documentation or instruction file
+
+Results should be submitted via email.
+
+Please send your submission to `DexGraspMotionChallenge@outlook.com` along with clear instructions for downloading the submission files.

@@ -4,7 +4,7 @@
 
 Grasp motion generation for human-like multi-fingered hands has wide applications in animation, robotic grasping, mixed reality interaction, etc. Therefore, we design a grasp motion generation challenge that aims at producing physical plausible grasp motion trajectories conditioned on 3D objects.
 
-The challenge is built on the **GraspM3 dataset**. An example for the training and testing of grasp motion generation will be provided prior to the challenge via github (this repository). 
+The challenge is built on the [**GraspM3 dataset**](https://lihaoming45.github.io/GraspM3/index.html). An example for the training and testing of grasp motion generation will be provided prior to the challenge via github ([This Repository](https://github.com/DexGraspMotionChallenge/DexGraspMotionChallenge2025)). 
 
 ## **Important Dates**
 
@@ -23,7 +23,7 @@ The challenge is built on the **GraspM3 dataset**. An example for the training a
 
 **Training Set**
 
-- The objects for the challenge are from the **ShapeNet** dataset, which contains **4,967** objects and approximately **160,000** trajectory records.
+- The objects for the challenge are from the **ShapeNet** dataset, which contains **5,048** objects and approximately **160,000** trajectory records.
 - All trajectories were tested in **Isaac Gym** and were able to successfully grasp the objects. Each object was assigned a mass of 200 grams and a friction coefficient of 1. A fixed PID controller with preset parameters was used for control.
 
 **Test Set**
@@ -33,15 +33,16 @@ The challenge is built on the **GraspM3 dataset**. An example for the training a
 ## **Evaluation**
 
 - The testing phase consists of an easy track and a hard track.
-    - In the easy track, the mass and friction parameters are the same as those in the training environment: each object was assigned a mass of 200 grams and a friction coefficient of 1.
+    - In the easy track, the mass and friction parameters are the same as those in the training environment: each object was assigned a mass of **200** grams and a friction coefficient of **1**.
     - In the hard track, the mass and the friction for each object are uniformly sampled from **[50grams, 500grams] and [0.1, 1].**
-- By default, all grasps are initialized in the righthand side, at a random position 15–20 cm away. The palm is oriented toward the object to ensure proper approach direction.  The orientation of the objects is uniformly randomized.
+- By default, all grasps are initialized in the righthand side, at a random position **15–20** cm away. The palm is oriented toward the object to ensure proper approach direction. The orientation of the objects is uniformly randomized.
 - Participants will be provided with training scripts, evaluation interfaces, and sample simulation pipelines to facilitate model development and evaluation.
 
 ## **Get Started**
 
 - Please go to the [HANDS Workshop official page](https://hands-workshop.org/challenge2025.html) to register your team.
-- An example for the training and testing of grasp motion generation can be found in this repository.
+- Dataset download links can be found in [here](https://drive.google.com/drive/folders/1nBVx9aubPUOk_FHKR8ec5tkQrTQcF2qq?usp=sharing).
+- An example for the training and testing of grasp motion generation can be found in [this repository](https://github.com/DexGraspMotionChallenge/DexGraspMotionChallenge2025).
 
 ## **Submission Method**
 
@@ -54,3 +55,8 @@ Participants are required to submit following files：
 Results should be submitted via email.
 
 Please send your submission to `DexGraspMotionChallenge@outlook.com` along with clear instructions for downloading the submission files.
+
+## **Support**
+
+Please report issues in our Github Repository.
+

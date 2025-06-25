@@ -37,6 +37,7 @@ The challenge is built on the [**GraspM3 dataset**](https://lihaoming45.github.i
     - In the hard track, the mass and the friction for each object are uniformly sampled from **[50grams, 500grams] and [0.1, 1].**
 - By default, all grasps are initialized in the righthand side, at a random position **15–20** cm away. The palm is oriented toward the object to ensure proper approach direction. The orientation of the objects is uniformly randomized.
 - Participants will be provided with training scripts, evaluation interfaces, and sample simulation pipelines to facilitate model development and evaluation.
+- **Participants are required to generate grasping sequences based on randomized initial hand poses. A successful grasp is defined as lifting the object by 30 cm.** The range of initial poses can be found in the README.md of this repo.
 
 ## **Get Started**
 

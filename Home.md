@@ -17,6 +17,7 @@ The challenge is built on the [**GraspM3 dataset**](https://lihaoming45.github.i
 - Participants are allowed to adjust simulation parameters, provided they clearly specify all modifications made to the environment. However, please note that altering these parameters may compromise the integrity of the evaluation setup and could result in rollout failures.
 - For fair comparisons, only methods trained using the datasets from this challenge are qualified for winning.
 - Participants may not use the objects not in the dataset  in any manner for developing the method, such as self-supervised pre-training on the test split, training reinforcement learning algorithms.
+- **Participants are required to generate grasping sequences based on randomized initial hand poses.** The range of initial poses can be found in the README.md of this repository.
 - Participants may use the objects  from the **Objaverse** dataset or other datasets to evaluate the algorithm before submission.
 
 ## **Dataset**
@@ -37,9 +38,10 @@ The challenge is built on the [**GraspM3 dataset**](https://lihaoming45.github.i
     - In the hard track, the mass and the friction for each object are uniformly sampled from **[50grams, 500grams] and [0.1, 1].**
 - By default, all grasps are initialized in the righthand side, at a random position **15–20** cm away. The palm is oriented toward the object to ensure proper approach direction. The orientation of the objects is uniformly randomized.
 - Participants will be provided with training scripts, evaluation interfaces, and sample simulation pipelines to facilitate model development and evaluation.
-- **Participants are required to generate grasping sequences based on randomized initial hand poses.**
-- **A successful grasp is defined as lifting the object by 30 cm.** The range of initial poses can be found in the README.md of this repo.
-- The grasp is also evaluated for human-likeness, quantified using an auto-encoder network adopted in  [Li et al., 2024; Pavlakos et al., 2019]. This auto-encoder is trained on  [Wang et al., 2023], and the human-likeness is measured by the mean per-joint position error (MPJPE) and smoothness error (SE), where lower values indicate more natural, human-like motions.
+- **A successful grasp is defined as lifting the object by 30 cm.**
+- The grasp is also evaluated for human-likeness, quantified using an auto-encoder network adopted in  [Li et al., 2024; Pavlakos et al., 2019]. This auto-encoder is trained on  [Wang et al., 2023], and the human-likeness is measured by the mean per-joint position error (**MPJPE**) and smoothness error (**SE**), where lower values indicate more natural, human-like motions. 
+- The smoothness of grasp trajectories is measured by the smoothness error (**SE**), defined as the average acceleration (L2-norm of second-order joint derivatives) across the trajectory.
+
 
 ## **Get Started**
 

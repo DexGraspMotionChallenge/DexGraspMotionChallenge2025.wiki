@@ -16,9 +16,9 @@ The challenge is built on the [**GraspM3 dataset**](https://lihaoming45.github.i
 - The evaluation process is conducted in Isaac Gym, and the test set objects are not visible to participants.
 - Participants are allowed to adjust simulation parameters, provided they clearly specify all modifications made to the environment. However, please note that altering these parameters may compromise the integrity of the evaluation setup and could result in rollout failures.
 - For fair comparisons, only methods trained using the datasets from this challenge are qualified for winning.
-- Participants may not use the objects not in the dataset  in any manner for developing the method, such as self-supervised pre-training on the test split, training reinforcement learning algorithms.
-- **Participants are required to generate grasping sequences based on randomized initial hand poses.** The range of initial poses can be found in the README.md of this repository.
-- Participants may use the objects  from the **Objaverse** dataset or other datasets to evaluate the algorithm before submission.
+- Participants may not use the objects not in the dataset for training, fine-tuning, self-supervised pretraining, or any other form of method development.
+- However, Participants may use the objects from the **Objaverse** dataset or other datasets to evaluate the algorithm before submission.
+- **Participants are required to generate grasping sequences based on randomized initial hand poses.** The range of initial poses can be found in the **README.md** of this repository.
 
 ## **Dataset**
 

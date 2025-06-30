@@ -8,8 +8,8 @@ The challenge is built on the [**GraspM3 dataset**](https://lihaoming45.github.i
 
 ## **Important Dates**
 
-- Submission Deadline:  September 1, 2025 **(TBD)**
-- Award Announcement and Workshop Presentations: September 15, 2025 **(TBD)**
+- **Submission deadline** for results: October 10, 2025 (11:59PM PST)
+- Results will be shared during the HANDS workshop at ICCV 2025
 
 ## **Rules**
 
@@ -57,7 +57,7 @@ Participants are required to submit following files：
 - Model inference code
 - Documentation or instruction file
 
-Results should be submitted via email.
+Results should be submitted via email. If the file size is too large, please provide an external download link.
 
 Please send your submission to `DexGraspMotionChallenge@outlook.com` along with clear instructions for downloading the submission files.
 

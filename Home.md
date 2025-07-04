@@ -65,6 +65,11 @@ Please send your submission to `DexGraspMotionChallenge@outlook.com` along with 
 
 Please report issues in our Github Repository.
 
+## **Organizers**
+
+![Organizers](https://github.com/user-attachments/assets/b5e593cb-b725-4ebd-aac1-524cf8f1fce5)
+
+
 ## **Citation**
 
 ```bibtex

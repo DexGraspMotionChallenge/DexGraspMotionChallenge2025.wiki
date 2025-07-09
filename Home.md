@@ -67,7 +67,8 @@ Please report issues in our Github Repository.
 
 ## **Organizers**
 
-![Organizers](https://github.com/user-attachments/assets/b5e593cb-b725-4ebd-aac1-524cf8f1fce5)
+![organizers_en](https://github.com/user-attachments/assets/2c431099-680e-48ce-b229-29d9b2a58b0c)
+
 
 
 ## **Citation**

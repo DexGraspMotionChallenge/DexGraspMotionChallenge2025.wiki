@@ -46,7 +46,7 @@ The challenge is built on the [**GraspM3 dataset**](https://lihaoming45.github.i
 ## **Get Started**
 
 - Please go to the [HANDS Workshop official page](https://hands-workshop.org/challenge2025.html) to register your team.
-- Dataset download links can be found in [here](https://drive.google.com/drive/folders/1nBVx9aubPUOk_FHKR8ec5tkQrTQcF2qq?usp=sharing). Please send an email to `DexGraspMotionChallenge@outlook.com`(preferably using a Google account) to request access to the dataset on Google Drive.
+- Dataset download links can be found in [here](https://drive.google.com/drive/folders/1nBVx9aubPUOk_FHKR8ec5tkQrTQcF2qq?usp=sharing). Please send an email to `DexGraspMotionChallenge@outlook.com` to request access to the dataset on Google Drive. In your email, please include your registered team name, institution, and a Google email address.
 - An example for the training and testing of grasp motion generation can be found in [this repository](https://github.com/DexGraspMotionChallenge/DexGraspMotionChallenge2025).
 - Participants are welcome to apply their own approaches in the challenge.
 
